@@ -1,0 +1,49 @@
+.hero {
+  padding: 0 $gap-md $gap-md;
+
+  &__inner {
+background: $primary-color;
+border-radius: 20px;
+padding: $gap-md $gap-lg;
+  }
+
+  &__content {
+display: inline-block;
+width: 48%;
+vertical-align: middle;
+  }
+
+  &__media {
+display: inline-block;
+width: 48%;
+vertical-align: middle;
+text-align: right;
+  }
+
+  &__title {
+font-size: 3rem;
+color: $dark-color;
+margin-bottom: $gap-md;
+  }
+
+  &__text {
+color: $dark-color;
+margin-bottom: $gap-lg;
+  }
+
+  &__button {
+display: inline-block;
+padding: 12px 28px;
+border: 1px solid $dark-color;
+border-radius: 999px;
+color: $dark-color;
+background: transparent;
+text-decoration: none;
+  }
+
+  &__img {
+width: 100%;
+max-width: 400px;
+margin-bottom: 40px;
+  }
+}

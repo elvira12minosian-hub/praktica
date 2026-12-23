@@ -1,0 +1,36 @@
+.header {
+  padding: $gap-md 0;
+  background: $light-color;
+}
+
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo img {
+  height: 60px;
+  width: auto;
+}
+
+.header__list {
+  display: flex;
+  gap: $gap-md;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header__link {
+  color: $dark-color;
+  text-decoration: none;
+}
+
+.header__link:hover {
+  color: #b98a70;
+}
+
+.burger {
+  display: none;
+}
